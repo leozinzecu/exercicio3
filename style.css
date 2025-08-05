@@ -1,0 +1,88 @@
+body {
+	height: 100vh;
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.quadrados {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 2em;
+}
+
+.quadrados div {
+	margin: auto;
+	margin-top: 2em;
+	height: 256px;
+	width: 256px;
+}
+
+.um {
+	background-color: blue;
+	order: 2;
+}
+
+.dois {
+	background-color: purple;
+	order: 1;
+}
+
+.treis {
+	background-color: gray;
+	order: 0;
+}
+
+@media (max-width: 831px) {
+	.um {
+		background-color: yellow;
+		order: 1;
+	}
+	.um::after {
+		content: "amarelo";
+	}
+
+	.dois {
+		background-color: green;
+		order: 0;
+	}
+	.dois::after {
+		content: "verde";
+	}
+
+	.treis {
+		border: solid 2px black;
+		background-color: white;
+		order: 2;
+	}
+	.treis::after {
+		content: "branco";
+	}
+}
+
+@media (max-width: 544px) {
+	.um {
+		background-color: red;
+		order: 0;
+	}
+	.um::after {
+		content: "vermelho";
+	}
+
+	.dois {
+		background-color: orangered;
+	}
+	.dois::after {
+		content: "laronja";
+	}
+
+	.treis {
+		background-color: black;
+		color: white;
+	}
+	.treis::after {
+		content: "preto";
+	}
+}
